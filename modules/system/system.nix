@@ -34,6 +34,7 @@
       bluez
       blueman
       spotify
+      python3
     ];
   };
 }

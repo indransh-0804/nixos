@@ -14,6 +14,7 @@
       }:
       {
         imports = with inputs.self.modules.homeManager; [
+          wallpaper
           terminal
           editor
           gtk

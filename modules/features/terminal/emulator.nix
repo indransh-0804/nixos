@@ -55,7 +55,7 @@
         conf.color_scheme = "catppuccin-custom"
 
         -- Window
-        conf.window_padding = { left = 1, right = 1, top = 0, bottom = 0 }
+        conf.window_padding = { left = 2, right = 2, top = 0, bottom = 0 }
         conf.window_decorations = "NONE"
         conf.text_background_opacity = 1.0
         conf.window_close_confirmation = "NeverPrompt"

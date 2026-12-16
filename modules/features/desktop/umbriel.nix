@@ -8,7 +8,7 @@
       ];
     };
   };
-  flake.modules.nixos.umbriel = {
+  flake.modules.nixos.desktop = {
     imports = [ inputs.umbriel.nixosModules.default ];
     programs.umbriel.enable = true;
     nix.settings = {

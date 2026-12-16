@@ -4,14 +4,14 @@
     {
       fonts = {
         packages = with pkgs; [
-	  # UI 
-	  inter 
-	  noto-fonts-color-emoji
+          # UI
+          inter
+          noto-fonts-color-emoji
 
-	  # Nerd Fonts
+          # Nerd Fonts
           nerd-fonts.symbols-only
 
-	  # Monospace 
+          # Monospace
           maple-mono.truetype
           fira-code
         ];
@@ -19,23 +19,26 @@
         enableDefaultPackages = false;
 
         fontconfig = {
-	  enable = true;
-	  defaultFonts = { 
+          enable = true;
+          defaultFonts = {
             serif = [ "Inter" ];
             sansSerif = [ ];
-            monospace = [ "Maple Mono" "Fira Code" ];
-	    emoji = [ " Noto Color Emoji" ];
-	  };
-	  antialias = true;
-	  hinting = { 
-	    enable = true;
-	    style = "slight";
-	    autohint = false;
-	  };
-	  subpixel = { 
-	    rgba = "rgb";
-	    lcdfilter = "default";
-	  };
+            monospace = [
+              "Maple Mono"
+              "Fira Code"
+            ];
+            emoji = [ " Noto Color Emoji" ];
+          };
+          antialias = true;
+          hinting = {
+            enable = true;
+            style = "slight";
+            autohint = false;
+          };
+          subpixel = {
+            rgba = "rgb";
+            lcdfilter = "default";
+          };
         };
       };
     };

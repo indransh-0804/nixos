@@ -1,13 +1,11 @@
 { inputs, ... }: {
   flake = {
     modules.nixos.features.imports = with inputs.self.modules.nixos; [
-      sddm
       media
       catppuccin
-      noctalia
-      umbriel
       font
       files
+      desktop
     ];
     modules.homeManager.indransh =
       {

@@ -3,6 +3,7 @@
     nixflix = {
       jellyfin = {
         enable = true;
+        openFirewall = true;
         apiKey._secret = config.sops.secrets."jellyfin/api_key".path;
         users.admin = {
           mutable = false;

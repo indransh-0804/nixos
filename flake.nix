@@ -20,6 +20,10 @@
 
   inputs = {
     catppuccin.url = "github:catppuccin/nix/release-26.11";
+    edgepad = {
+      url = "github:assembledev/edgepad";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     flake-file.url = "github:denful/flake-file";
     flake-parts = {
       url = "github:hercules-ci/flake-parts";

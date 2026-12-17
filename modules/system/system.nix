@@ -35,6 +35,7 @@
       blueman
       spotify
       python3
+      libnotify
     ];
   };
 }

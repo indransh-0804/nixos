@@ -19,6 +19,27 @@
         "type": "github"
       }
     },
+    "edgepad": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay"
+      },
+      "locked": {
+        "lastModified": 1797444329,
+        "narHash": "sha256-0F3s+NEgYjFaAnVKH/4DllWBVyQ0bsgTRG/N79/P9J0=",
+        "owner": "assembledev",
+        "repo": "edgepad",
+        "rev": "e089875675d6e14301f42de142bcb22d734112ff",
+        "type": "github"
+      },
+      "original": {
+        "owner": "assembledev",
+        "repo": "edgepad",
+        "type": "github"
+      }
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -436,6 +457,7 @@
     "root": {
       "inputs": {
         "catppuccin": "catppuccin",
+        "edgepad": "edgepad",
         "flake-file": "flake-file",
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
@@ -450,6 +472,27 @@
         "sops-nix": "sops-nix",
         "systems": "systems_2",
         "umbriel": "umbriel"
+      }
+    },
+    "rust-overlay": {
+      "inputs": {
+        "nixpkgs": [
+          "edgepad",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1783058364,
+        "narHash": "sha256-felUcVUtcdI15evRNkVfLq3opwceShhbrJt6hDlZvrk=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "e7a078c7feb51f37955a832b22a96de5fccb1f7a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
       }
     },
     "sops-nix": {

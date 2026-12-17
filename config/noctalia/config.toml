@@ -4,6 +4,7 @@ high_contrast = false
 ui_scale = 1.0
 
 [audio]
+application_volume_sinks = []
 colorize_icons = false
 enable_notification_sounds = true
 enable_overdrive = false
@@ -126,7 +127,7 @@ width = 900
     [control_center.calendar]
     hide_past_events = false
     past_events_threshold_minutes = 30
-    show_events_card = true
+    show_events_card = false
     show_events_location = false
     show_week_numbers = false
 
@@ -245,8 +246,16 @@ enabled = false
     command = ""
 
 [idle]
-behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
-pre_action_fade_seconds = 5.0
+behavior_order = [ "lock", "screen-off", "lock-and-suspend", "Backlight Off" ]
+pre_action_fade_seconds = 0.0
+
+    [idle.behavior."Backlight Off"]
+    action = "command"
+    command = "brightnessctl -d asus::kbd_backlight -s set 0"
+    enabled = true
+    locked_timeout = 0.0
+    resume_command = "brightnessctl -d asus::kbd_backlight -r"
+    timeout = 15.0
 
     [idle.behavior.lock]
     action = "lock"
@@ -497,7 +506,7 @@ niri_overview_type_to_launch_enabled = false
 offline_mode = false
 panel_anchor_bar = "default"
 password_style = "random"
-polkit_agent = true
+polkit_agent = false
 polkit_colorize_icons = false
 popup_borders = true
 popup_shadows = true
@@ -600,6 +609,7 @@ umbriel_overview_type_to_launch_enabled = false
     append_mode_suffix = true
     confirm_region = false
     copy_to_clipboard = true
+    delete_clears_clipboard = true
     directory = ""
     filename_pattern = ""
     format = "png"

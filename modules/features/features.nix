@@ -6,6 +6,7 @@
       font
       files
       desktop
+      trackpad
     ];
     modules.homeManager.indransh =
       {
